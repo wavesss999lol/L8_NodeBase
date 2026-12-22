@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Personal environment variables
+.env
+
+# Temporary files
+sandbox/
+*.log
+
+# Editor settings
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
