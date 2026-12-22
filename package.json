@@ -9,5 +9,20 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wavesss999lol/L8_NodeBase.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wavesss999lol/L8_NodeBase/issues"
+  },
+  "homepage": "https://github.com/wavesss999lol/L8_NodeBase#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
 }
