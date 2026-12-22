@@ -3,13 +3,18 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "type": "commonjs",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "nodemon --ext js --ignore sandbox/ --ignore users/ index.js development",
+    "build": "nodemon --ext js --ignore sandbox/ --ignore users/ index.js production",
+    "deploy": "nodemon --ext js --ignore sandbox/ --ignore users/ index.js domain",
+    "files": "node testFiles.js",
+    "passwords": "node passwords.js",
+    "users": "node use.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/wavesss999lol/L8_NodeBase.git"

@@ -12,3 +12,16 @@ const { hasEnoughMemory, checkAccess } = require("./os");
 checkAccess();
 
 console.log("Свободно больше 4 ГБ:", hasEnoughMemory());
+
+const dotenv = require("dotenv");
+
+const mode = process.argv[2] || "development";
+
+const appConfig = {};
+
+dotenv.config({
+  path: `.env.${mode}`,
+  processEnv: appConfig,
+});
+
+console.log("Текущий режим работы:", appConfig.MODE);
